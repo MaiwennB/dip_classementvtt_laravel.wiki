@@ -1,4 +1,7 @@
-Plateforme qui permet de crée un classement de temps pour des pistes de decentes vtt
+Plateforme qui permet de crée un classement de temps pour des pistes de décentes VTT (SCRATCH).
+Les associations ont la possibilité d'ajouter des pistes.
+Les adhérents peuvent ensuite saisir leurs temps sur les piste de leur association.
+Dans leur profile ils pourront avoir un historique et pour chaque piste un classement du meilleur temps au scratch.
 
 → COINS ASSOCIATION
 Saisir , visualiser , modifier et supprimer des pistes
